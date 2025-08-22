@@ -1,0 +1,9 @@
+numpy
+pandas
+networkx
+torch
+torch_geometric
+scikit-learn
+streamlit
+matplotlib
+yaml
